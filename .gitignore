@@ -1,0 +1,9 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+*.slxc
+
+# OS
+.DS_Store
